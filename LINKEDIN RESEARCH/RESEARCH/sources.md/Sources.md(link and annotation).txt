@@ -1,0 +1,51 @@
+# Research Sources - LinkedIn Organic Content Strategy for B2B SaaS
+
+**Chosen Topic:** LinkedIn Organic Content Strategy for B2B SaaS
+
+**Date:** June 2026
+
+## 10 Experts
+
+1. **Peep Laja** (Wynter)  
+   Profile: https://linkedin.com/in/peeplaja  
+   Annotation: B2B messaging, buyer research and conversion expert.
+
+2. **Jason Lemkin** (SaaStr)  
+   Profile: https://linkedin.com/in/jasonmlemkin  
+   Annotation: SaaS growth legend, founder-led content & strategy.
+
+3. **Gal Aga** (Aligned)  
+   Profile: https://linkedin.com/in/galaga  
+   An4. **Adam Robinson** (Retention.com)  
+   Profile: https://linkedin.com/in/retentionadam  
+   Annotation: Bootstrapped to multi-million ARR with strong founder brand.
+
+4. **Adam Robinson** (Retention.com)  
+   Profile: https://linkedin.com/in/retentionadam  
+   Annotation: Bootstrapped to multi-million ARR with strong founder brand.
+
+5. **Matt Barker**  
+   Profile: https://linkedin.com/in/mattjbarker1  
+   Annotation: LinkedIn writing, content strategy and organic growth specialist.
+
+6. **Rosanna Campbell**  
+   Profile: https://linkedin.com/in/rosannacampbell  
+   Annotation: B2B SaaS LinkedIn ghostwriter & content marketer.
+
+7. **Tommy Clark**  
+   Profile: https://linkedin.com/in/tclarkmedia  
+   Annotation: B2B SaaS founder-led content and LinkedIn strategist.
+
+8. **Sam Dunning** (Breaking B2B)  
+   Profile: https://uk.linkedin.com/in/samdunning  
+   Annotation: SaaS SEO & organic growth expert.
+
+9. **Zach Chmael** (Averi)  
+   Profile: https://linkedin.com/in/zach-chmael-18326bb6  
+   Annotation: AI-powered content marketing and growth tactics.notation: Generates 65%+ pipeline from LinkedIn organic.
+
+10. **Joshua Stout**  
+    Profile: https://linkedin.com/in/joshua-stout  
+    Annotation: B2B LinkedIn Ads + Organic strategist.
+
+**Note:** All content is publicly collected from LinkedIn. posts are organized by author in the `/research/linkedin-posts/` folder.
